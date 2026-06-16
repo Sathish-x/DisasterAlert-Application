@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#0F172A"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="⚙️ Settings"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvName"
+        android:textColor="#E2E8F0"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="#1E293B"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvLocation"
+        android:textColor="#E2E8F0"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="#1E293B"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvHelp"
+        android:textColor="#E2E8F0"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="#1E293B"/>
+
+</LinearLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DisasterAlert</string>
+    <string name="title_activity_settings_actiivity">settingsActiivity</string>
+</resources>
